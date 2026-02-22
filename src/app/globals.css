@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --accent-primary: #3D8A5A;
+  --accent-light: #C8F0D8;
+  --accent-warm: #D89575;
+  --bg-primary: #F5F4F1;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #FAFAF8;
+  --bg-muted: #EDECEA;
+  --border-subtle: #E5E4E1;
+  --border-strong: #D1D0CD;
+  --text-primary: #1A1918;
+  --text-secondary: #6D6C6A;
+  --text-tertiary: #9C9B99;
+  --status-positive: #4D9B6A;
+  --status-negative: #D08068;
+  --status-warning: #D4A64A;
+  --tab-inactive: #A8A7A5;
+  --kakao: #FEE500;
+  --naver: #03C75A;
+}
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+
+  .font-outfit {
+    font-family: "Outfit", sans-serif;
+  }
+}
