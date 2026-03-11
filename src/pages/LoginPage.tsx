@@ -1,8 +1,28 @@
 import { useNavigate } from 'react-router'
 import { MessageCircle, Smartphone, Utensils } from 'lucide-react'
+import { supabase } from '@/lib/supabase'
 
 export function LoginPage() {
   const navigate = useNavigate()
+
+  async function handleKakaoLogin() {
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: 'kakao',
+      options: {
+        redirectTo: `${window.location.origin}/auth/callback`,
+      },
+    })
+    if (error) console.error('Kakao login error:', error)
+  }
+
+  function handleNaverLogin() {
+    const clientId = import.meta.env.VITE_NAVER_CLIENT_ID
+    const redirectUri = encodeURIComponent(`${window.location.origin}/auth/callback`)
+    const state = 'naver'
+
+    window.location.href =
+      `https://nid.naver.com/oauth2.0/authorize?response_type=code&client_id=${clientId}&redirect_uri=${redirectUri}&state=${state}`
+  }
 
   return (
     <div className="mx-auto flex h-full w-full max-w-[393px] flex-col bg-[var(--bg-primary)] font-outfit">
@@ -18,7 +38,7 @@ export function LoginPage() {
       {/* Login Buttons */}
       <div className="flex flex-col gap-3 px-6">
         <button
-          onClick={() => navigate('/home')}
+          onClick={handleKakaoLogin}
           className="flex h-[52px] items-center justify-center gap-2 rounded-xl bg-[var(--kakao)]"
         >
           <MessageCircle size={20} className="text-[#191919]" />
@@ -26,7 +46,7 @@ export function LoginPage() {
         </button>
 
         <button
-          onClick={() => navigate('/home')}
+          onClick={handleNaverLogin}
           className="flex h-[52px] items-center justify-center gap-2 rounded-xl bg-[var(--naver)]"
         >
           <span className="text-lg font-bold text-white">N</span>

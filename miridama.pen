@@ -6786,7 +6786,7 @@
       "type": "frame",
       "id": "TFCeV",
       "x": 0,
-      "y": 2844,
+      "y": 2843,
       "name": "Desktop_01_Splash",
       "clip": true,
       "width": 1440,
@@ -13554,7 +13554,8 @@
                           "fill": "$text-secondary",
                           "content": "시간대별 최대 주문 수를 설정합니다",
                           "fontFamily": "Outfit",
-                          "fontSize": 12
+                          "fontSize": 12,
+                          "fontWeight": "normal"
                         }
                       ]
                     },
@@ -15866,7 +15867,8 @@
                       "fill": "$text-secondary",
                       "content": "픽업 11:30 · 30,500원",
                       "fontFamily": "Outfit",
-                      "fontSize": 12
+                      "fontSize": 12,
+                      "fontWeight": "normal"
                     }
                   ]
                 },
@@ -16027,7 +16029,8 @@
                       "fill": "$text-secondary",
                       "content": "픽업 11:00 · 17,000원",
                       "fontFamily": "Outfit",
-                      "fontSize": 12
+                      "fontSize": 12,
+                      "fontWeight": "normal"
                     }
                   ]
                 },
@@ -16188,7 +16191,8 @@
                       "fill": "$text-tertiary",
                       "content": "픽업 10:30 · 10,500원",
                       "fontFamily": "Outfit",
-                      "fontSize": 12
+                      "fontSize": 12,
+                      "fontWeight": "normal"
                     }
                   ]
                 }
@@ -16352,7 +16356,8 @@
                       "fill": "$text-secondary",
                       "content": "고객명",
                       "fontFamily": "Outfit",
-                      "fontSize": 13
+                      "fontSize": 13,
+                      "fontWeight": "normal"
                     },
                     {
                       "type": "text",
@@ -16380,7 +16385,8 @@
                       "fill": "$text-secondary",
                       "content": "픽업 시간",
                       "fontFamily": "Outfit",
-                      "fontSize": 13
+                      "fontSize": 13,
+                      "fontWeight": "normal"
                     },
                     {
                       "type": "text",
@@ -16408,7 +16414,8 @@
                       "fill": "$text-secondary",
                       "content": "연락처",
                       "fontFamily": "Outfit",
-                      "fontSize": 13
+                      "fontSize": 13,
+                      "fontWeight": "normal"
                     },
                     {
                       "type": "text",
@@ -16487,7 +16494,8 @@
                           "fill": "$text-secondary",
                           "content": "x1",
                           "fontFamily": "Outfit",
-                          "fontSize": 12
+                          "fontSize": 12,
+                          "fontWeight": "normal"
                         }
                       ]
                     },
@@ -16543,7 +16551,8 @@
                           "fill": "$text-secondary",
                           "content": "x1",
                           "fontFamily": "Outfit",
-                          "fontSize": 12
+                          "fontSize": 12,
+                          "fontWeight": "normal"
                         }
                       ]
                     },
@@ -16633,7 +16642,8 @@
                   "width": "fill_container",
                   "content": "매장 상황에 따라 고객에게 지연 안내를 보낼 수 있습니다.",
                   "fontFamily": "Outfit",
-                  "fontSize": 12
+                  "fontSize": 12,
+                  "fontWeight": "normal"
                 },
                 {
                   "type": "frame",
